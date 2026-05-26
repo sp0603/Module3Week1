@@ -1,0 +1,14 @@
+/Users/sydneyporter/git-repos/Module3Week1/Module3Week1/bin/Debug/net10.0/Module3Week1
+/Users/sydneyporter/git-repos/Module3Week1/Module3Week1/bin/Debug/net10.0/Module3Week1.deps.json
+/Users/sydneyporter/git-repos/Module3Week1/Module3Week1/bin/Debug/net10.0/Module3Week1.runtimeconfig.json
+/Users/sydneyporter/git-repos/Module3Week1/Module3Week1/bin/Debug/net10.0/Module3Week1.dll
+/Users/sydneyporter/git-repos/Module3Week1/Module3Week1/bin/Debug/net10.0/Module3Week1.pdb
+/Users/sydneyporter/git-repos/Module3Week1/Module3Week1/obj/Debug/net10.0/Module3Week1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sydneyporter/git-repos/Module3Week1/Module3Week1/obj/Debug/net10.0/Module3Week1.AssemblyInfoInputs.cache
+/Users/sydneyporter/git-repos/Module3Week1/Module3Week1/obj/Debug/net10.0/Module3Week1.AssemblyInfo.cs
+/Users/sydneyporter/git-repos/Module3Week1/Module3Week1/obj/Debug/net10.0/Module3Week1.csproj.CoreCompileInputs.cache
+/Users/sydneyporter/git-repos/Module3Week1/Module3Week1/obj/Debug/net10.0/Module3Week1.dll
+/Users/sydneyporter/git-repos/Module3Week1/Module3Week1/obj/Debug/net10.0/refint/Module3Week1.dll
+/Users/sydneyporter/git-repos/Module3Week1/Module3Week1/obj/Debug/net10.0/Module3Week1.pdb
+/Users/sydneyporter/git-repos/Module3Week1/Module3Week1/obj/Debug/net10.0/Module3Week1.genruntimeconfig.cache
+/Users/sydneyporter/git-repos/Module3Week1/Module3Week1/obj/Debug/net10.0/ref/Module3Week1.dll
